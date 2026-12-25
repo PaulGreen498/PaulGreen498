@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there, I'm PaulGreen498
 
-<!--
-**PaulGreen498/PaulGreen498** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher who is into fountain pens and synths
 
-Here are some ideas to get you started:
+> Yo — Computer science student | Haskell | native Finnish, learning Malay | fermentation 🌙
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Off the clock
+
+- ⚡ I prefer tabs, but I will not fight you about it.
+
+### Quick intro
+
+- 🗣️ Learning Norwegian & Danish
+- 🎯 Interested in databases and performance
+- 🌱 Learning Slovak and Finnish
+
+### Spoken languages
+
+- Native Indonesian, fluent Italian
+
+### Things I build with
+
+- Swift, Python, Python & PyTorch, Kotlin & Android, C#, Ruby, Python & FastAPI
+
+### Beyond code
+
+- Loves game dev
+- Will happily debate editor themes
+
+_Always happy to talk shop._
